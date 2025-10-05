@@ -19,10 +19,3 @@ Este repositorio contiene el código fuente del sitio web de **Casa Bonicha**, u
 ## 🌐 Visualización
 El sitio está disponible en GitHub Pages:  
 👉https://ytambieneshumana-spec.github.io/bonicha/index.html 
----
-
-## 🛠️ Instalación y uso local
-1. Clonar este repositorio:
-   ```bash
-   git clone https://github.com/tuusuario/bonicha.git
-
